@@ -1,0 +1,20 @@
+disabled = false
+locale = "zh-cn"
+label = "简体中文"
+weight = 1
+title = "luluuuse"
+
+[params]
+  displayName = "中文"
+  isoCode = "zh-cn"
+  rtl = false
+  dateFormat = "2006年1月2日"
+  description = "luluuuse 的个人博客：技术笔记、工具开发与系统折腾实践"
+
+  [params.author]
+    name = "luluuuse"
+    headline = "记录技术笔记、工具开发与系统折腾"
+    bio = "这里是 luluuuse 的个人站点，托管于 GitHub Pages，使用 Hugo 与 Blowfish 主题构建。"
+    links = [
+      { github = "https://github.com/luluuuse" },
+    ]

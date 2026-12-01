@@ -1,0 +1,56 @@
+{{ define "main" }}
+  <article class="article-container">
+    {{ with .Params.ascii }}
+    <pre class="ascii-art">{{ . }}</pre>
+    {{ end }}
+
+    <header class="article-header">
+      <h1 class="page-title">{{ .Title }}</h1>
+      {{ with .Description }}
+      <p class="article-desc"># {{ . }}</p>
+      {{ end }}
+      <div class="article-meta">
+        <span>author: {{ .Params.author | default .Site.Params.author }}</span>
+        {{ if not .Date.IsZero }}
+        <span>date: {{ .Date.Format "2006-01-02" }}</span>
+        {{ end }}
+        <span>words: {{ .WordCount }}</span>
+        <span>read_time: {{ .ReadingTime }}m</span>
+      </div>
+      {{ with .Params.tags }}
+      <div class="tag-row">
+        {{ range . }}
+        <a class="tag" href="{{ (printf "/tags/%s/" (. | urlize)) | relURL }}">#{{ . }}</a>
+        {{ end }}
+      </div>
+      {{ end }}
+    </header>
+
+    {{ if and (.TableOfContents) (gt (len .TableOfContents) 32) }}
+    <aside class="toc-box" aria-label="Table of contents">
+      <div class="cmd-line"><span class="cmd-prefix">$</span> ls -la ./sections/</div>
+      <div class="toc-body">{{ .TableOfContents }}</div>
+    </aside>
+    {{ end }}
+
+    <section class="cmd-block">
+      <div class="cmd-line"><span class="cmd-prefix">$</span> less {{ if .File }}{{ .File.LogicalName }}{{ else }}index.md{{ end }}</div>
+      <div class="prose">
+        {{ .Content }}
+      </div>
+    </section>
+
+    <nav class="post-nav" aria-label="Adjacent posts">
+      <div class="post-nav-prev">
+        {{ with .PrevInSection }}
+        <a href="{{ .RelPermalink }}">← prev {{ .Title }}</a>
+        {{ end }}
+      </div>
+      <div class="post-nav-next">
+        {{ with .NextInSection }}
+        <a href="{{ .RelPermalink }}">next {{ .Title }} →</a>
+        {{ end }}
+      </div>
+    </nav>
+  </article>
+{{ end }}

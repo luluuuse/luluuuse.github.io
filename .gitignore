@@ -1,0 +1,10 @@
+# Hugo generated files (built automatically by GitHub Actions)
+/public/
+/resources/
+.hugo_build.lock
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

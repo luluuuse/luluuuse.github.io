@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="{{ .Site.LanguageCode | default "zh-cn" }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }} - {{ .Site.Title }}{{ end }}</title>
+  <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}">
+  <link rel="stylesheet" href="{{ "css/crt-terminal.css" | relURL }}">
+  <link rel="alternate" type="application/rss+xml" title="{{ .Site.Title }}" href="{{ "index.xml" | relURL }}">
+</head>
+<body class="{{ if .Site.Params.enableScanlines }}crt-scanlines{{ end }}" data-search-url="{{ "index.json" | relURL }}">
+  <div class="crt-overlay" aria-hidden="true"></div>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <div class="terminal-shell">
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="{{ .Site.Home.RelPermalink }}">
+          <span class="brand-cursor">█</span> {{ .Site.Title }}
+        </a>
+        <nav class="site-nav" aria-label="Main navigation">
+          {{ range .Site.Menus.main }}
+          <a href="{{ .URL | relURL }}" class="nav-link{{ if $.IsMenuCurrent "main" . }} active{{ end }}">{{ .Name }}</a>
+          {{ end }}
+        </nav>
+        <div class="header-tools">
+          <button type="button" id="search-trigger" class="tool-btn" title="搜索站内文章 (快捷键 /)">/ find</button>
+          <button type="button" id="crt-toggle" class="tool-btn" title="切换 CRT 扫描线">CRT:ON</button>
+        </div>
+      </div>
+    </header>
+
+    <div class="prompt-bar">
+      <span class="prompt-user">{{ .Site.Params.terminalUser | default "user" }}@{{ .Site.Params.terminalHost | default "localhost" }}</span>:<span class="prompt-dir">{{ .Site.Params.terminalDir | default "~/blog" }}</span>$
+      <span class="prompt-cmd">cd {{ .RelPermalink }}</span>
+    </div>
+
+    <main id="main-content" class="terminal-main">
+      {{ block "main" . }}{{ end }}
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-echo">
+        <span class="cmd-prefix">$</span> echo "Maintained by {{ .Site.Params.author | default .Site.Title }}"
+      </div>
+      <div class="footer-meta">
+        <span>Maintained by {{ .Site.Params.author | default .Site.Title }}</span>
+        {{ with .Lastmod }}
+        <span class="sep">|</span>
+        <span>Last updated {{ .Format "2006-01-02" }}</span>
+        {{ end }}
+      </div>
+
+      <div class="vim-statusbar" role="status" aria-live="polite">
+        <span class="vim-mode">NORMAL</span>
+        <span class="vim-file">{{ if .IsHome }}README.md{{ else if .File }}{{ .File.LogicalName }}{{ else }}index.md{{ end }}</span>
+        <span class="vim-stats">words: {{ .WordCount }}</span>
+        <span class="vim-keys" title="Vim 快捷键：j/k 滚动，gg 顶部，G 底部，/ 搜索">j/k · gg/G · /</span>
+        <span class="vim-pos" id="vim-pos">TOP</span>
+        <button type="button" id="back-to-top" class="vim-top-btn">↑ TOP</button>
+      </div>
+
+      <div class="copyright">
+        © {{ now.Year }} {{ .Site.Params.author | default .Site.Title }} · {{ .Site.Params.footerNote | default "Made with Hugo & CRT Terminal" }}
+      </div>
+    </footer>
+  </div>
+
+  <!-- Search Modal: $ find . -name -->
+  <div id="search-modal" class="search-modal" hidden aria-modal="true" role="dialog" aria-label="站内搜索">
+    <div class="search-window">
+      <div class="search-header">
+        <span class="cmd-prefix">$</span> find . -name
+        <input type="text" id="search-input" class="search-input" placeholder="输入关键词搜索文章与指南..." autocomplete="off">
+        <button type="button" id="search-close" class="tool-btn">Esc</button>
+      </div>
+      <div class="search-hints">Enter 打开 · ↑↓ 选择 · Esc 关闭</div>
+      <ul id="search-results" class="search-results"></ul>
+    </div>
+  </div>
+
+  <script src="{{ "js/crt-terminal.js" | relURL }}" defer></script>
+</body>
+</html>

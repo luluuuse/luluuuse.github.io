@@ -1,0 +1,60 @@
+{{ define "main" }}
+  <section class="cmd-block">
+    <div class="cmd-line"><span class="cmd-prefix">$</span> cat index.md</div>
+    {{ with .Params.ascii }}
+    <pre class="ascii-art">{{ . }}</pre>
+    {{ end }}
+    <h1 class="page-title">{{ .Title }}</h1>
+    <div class="prose">
+      {{ .Content }}
+    </div>
+  </section>
+
+  <section class="cmd-block">
+    <div class="cmd-line"><span class="cmd-prefix">$</span> tree .</div>
+    <div class="tree-view" role="navigation" aria-label="Guide directory tree">
+      <div class="tree-root">.</div>
+
+      {{/* If this is the top-level /guides/ section, list child guide books and their pages */}}
+      {{ $sections := .Sections }}
+      {{ $pages := .RegularPages }}
+
+      {{/* Render direct pages first (e.g., intro/overview) */}}
+      {{ $totalTop := add (len $sections) (len $pages) }}
+      {{ $idx := 0 }}
+
+      {{ range $pages }}
+        {{ $idx = add $idx 1 }}
+        {{ $isLast := eq $idx $totalTop }}
+        <div class="tree-node">
+          <span class="tree-branch">{{ if $isLast }}└── {{ else }}├── {{ end }}</span>
+          <a class="tree-link" href="{{ .RelPermalink }}">{{ .Title }}</a>
+          {{ with .Params.group }}<span class="tree-tag">[{{ . }}]</span>{{ end }}
+        </div>
+      {{ end }}
+
+      {{ range $sec := $sections }}
+        {{ $idx = add $idx 1 }}
+        {{ $isLastSec := eq $idx $totalTop }}
+        <div class="tree-node tree-dir">
+          <span class="tree-branch">{{ if $isLastSec }}└── {{ else }}├── {{ end }}</span>
+          <a class="tree-link tree-dir-link" href="{{ $sec.RelPermalink }}">{{ $sec.Title }}/</a>
+        </div>
+        {{ $children := $sec.RegularPages.ByWeight }}
+        {{ $childCount := len $children }}
+        {{ range $cIdx, $child := $children }}
+          {{ $isLastChild := eq (add $cIdx 1) $childCount }}
+          <div class="tree-node tree-child">
+            <span class="tree-branch">{{ if $isLastSec }}&nbsp;&nbsp;&nbsp;&nbsp;{{ else }}│&nbsp;&nbsp;&nbsp;{{ end }}{{ if $isLastChild }}└── {{ else }}├── {{ end }}</span>
+            <a class="tree-link" href="{{ $child.RelPermalink }}">{{ $child.Title }}</a>
+          </div>
+        {{ end }}
+      {{ end }}
+
+      {{/* Support grouped chapters via front matter `group` inside a single guide hub */}}
+      {{ if and (eq (len $sections) 0) (gt (len $pages) 0) }}
+      <div class="tree-hint"># 提示：在章节目录中新建子目录或按 weight 排序，即可自动生成多级目录树</div>
+      {{ end }}
+    </div>
+  </section>
+{{ end }}

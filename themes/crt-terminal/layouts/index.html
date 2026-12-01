@@ -1,0 +1,46 @@
+{{ define "main" }}
+  {{ with .Site.Params.homeAscii }}
+  <pre class="ascii-art" aria-label="{{ $.Site.Title }}">{{ . }}</pre>
+  {{ end }}
+
+  <section class="cmd-block">
+    <div class="cmd-line"><span class="cmd-prefix">$</span> cat README.md</div>
+    <div class="prose">
+      {{ .Content }}
+    </div>
+  </section>
+
+  <section class="cmd-block">
+    <div class="cmd-line"><span class="cmd-prefix">$</span> ls -la ./posts/</div>
+    {{ $posts := where .Site.RegularPages "Section" "posts" }}
+    <div class="ls-meta">total {{ len $posts }}</div>
+    <ul class="ls-list">
+      {{ range first 10 $posts }}
+      <li class="ls-item">
+        <span class="ls-perm">-rw-r--r--</span>
+        <time class="ls-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>
+        <span class="ls-words">{{ printf "%4d" .WordCount }}w</span>
+        <a class="ls-title" href="{{ .RelPermalink }}">{{ .Title }}</a>
+      </li>
+      {{ end }}
+    </ul>
+    <p class="more-link"><a href="{{ "/posts/" | relURL }}">$ ls ./posts/ --all →</a></p>
+  </section>
+
+  {{ $guides := .Site.GetPage "section" "guides" }}
+  {{ if $guides }}
+  <section class="cmd-block">
+    <div class="cmd-line"><span class="cmd-prefix">$</span> ls -la ./guides/</div>
+    <ul class="ls-list">
+      {{ range $guides.Sections }}
+      <li class="ls-item">
+        <span class="ls-perm">drwxr-xr-x</span>
+        <time class="ls-date">{{ .Lastmod.Format "2006-01-02" }}</time>
+        <span class="ls-words">{{ printf "%2d" (len .RegularPagesRecursive) }}篇</span>
+        <a class="ls-title" href="{{ .RelPermalink }}">{{ .Title }}/</a>
+      </li>
+      {{ end }}
+    </ul>
+  </section>
+  {{ end }}
+{{ end }}

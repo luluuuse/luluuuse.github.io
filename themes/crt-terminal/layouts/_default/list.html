@@ -1,0 +1,45 @@
+{{ define "main" }}
+  {{ with .Params.ascii }}
+  <pre class="ascii-art">{{ . }}</pre>
+  {{ end }}
+
+  <section class="cmd-block">
+    <div class="cmd-line"><span class="cmd-prefix">$</span> cat index.md</div>
+    <h1 class="page-title">{{ .Title }}</h1>
+    {{ with .Content }}
+    <div class="prose">{{ . }}</div>
+    {{ end }}
+  </section>
+
+  {{ if .Pages }}
+  <section class="cmd-block">
+    <div class="cmd-line"><span class="cmd-prefix">$</span> ls -la .</div>
+    <div class="ls-meta">total {{ len .Pages }}</div>
+    <ul class="ls-list">
+      {{ range .Paginator.Pages }}
+      <li class="ls-item">
+        <span class="ls-perm">{{ if .IsSection }}drwxr-xr-x{{ else }}-rw-r--r--{{ end }}</span>
+        <time class="ls-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>
+        <span class="ls-words">{{ printf "%4d" .WordCount }}w</span>
+        <a class="ls-title" href="{{ .RelPermalink }}">{{ .Title }}</a>
+        {{ with .Params.tags }}
+        <span class="ls-tags">{{ range . }}#{{ . }} {{ end }}</span>
+        {{ end }}
+      </li>
+      {{ end }}
+    </ul>
+
+    {{ if gt .Paginator.TotalPages 1 }}
+    <nav class="pagination" aria-label="Pagination">
+      {{ if .Paginator.HasPrev }}
+      <a href="{{ .Paginator.Prev.URL }}">← prev</a>
+      {{ end }}
+      <span>page {{ .Paginator.PageNumber }} / {{ .Paginator.TotalPages }}</span>
+      {{ if .Paginator.HasNext }}
+      <a href="{{ .Paginator.Next.URL }}">next →</a>
+      {{ end }}
+    </nav>
+    {{ end }}
+  </section>
+  {{ end }}
+{{ end }}
