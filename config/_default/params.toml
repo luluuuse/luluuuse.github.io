@@ -3,7 +3,7 @@ defaultAppearance = "dark"
 autoSwitchAppearance = true
 enableSearch = true
 enableCodeCopy = true
-mainSections = ["posts", "guides"]
+mainSections = ["posts", "guides", "hiking"]
 
 [header]
   layout = "basic"
