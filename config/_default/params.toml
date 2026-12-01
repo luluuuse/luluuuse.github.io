@@ -1,8 +1,9 @@
-colorScheme = "blowfish"
+colorScheme = "ocean"
 defaultAppearance = "dark"
 autoSwitchAppearance = true
 enableSearch = true
 enableCodeCopy = true
+mainSections = ["posts", "guides"]
 
 [header]
   layout = "basic"
@@ -15,12 +16,14 @@ enableCodeCopy = true
   showScrollToTop = true
 
 [homepage]
-  layout = "profile"
+  layout = "background"
+  homepageImage = "img/home-bg.svg"
+  layoutBackgroundBlur = false
   showRecent = true
-  showRecentItems = 5
+  showRecentItems = 6
   showMoreLink = true
   showMoreLinkDest = "/posts/"
-  cardView = false
+  cardView = true
 
 [article]
   showDate = true
@@ -39,9 +42,9 @@ enableCodeCopy = true
 [list]
   showBreadcrumbs = true
   showSummary = true
-  showCards = false
+  showCards = true
   groupByYear = true
-  cardView = false
+  cardView = true
 
 [sitemap]
   excludedKinds = ["taxonomy", "term"]

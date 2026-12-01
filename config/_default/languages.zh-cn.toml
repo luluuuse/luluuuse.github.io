@@ -14,6 +14,7 @@ title = "luluuuse"
   [params.author]
     name = "luluuuse"
     headline = "记录技术笔记、工具开发与系统折腾"
+    image = "img/author.svg"
     bio = "这里是 luluuuse 的个人站点，托管于 GitHub Pages，使用 Hugo 与 Blowfish 主题构建。"
     links = [
       { github = "https://github.com/luluuuse" },
