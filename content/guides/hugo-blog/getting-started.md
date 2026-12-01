@@ -7,8 +7,8 @@ tags: ["Hugo"]
 
 ## 目录结构说明
 
-- `hugo.toml`：站点全局配置、导航菜单与首页 ASCII Art。
-- `themes/crt-terminal/`：自定义 CRT 终端主题模板、样式与 Vim 快捷键脚本。
+- `config/_default/`：站点全局配置、导航菜单与首页样式（Ocean 配色、全屏背景图）。
+- Hugo Modules：通过 Hugo Modules 引入 Blowfish v3 主题（`github.com/nunocoracao/blowfish/v3`）。
 - `content/posts/`：日常博客文章。
-- `content/guides/`：专题指南，支持 `$ tree .` 自动渲染目录树。
+- `content/guides/`：专题指南，按专题整理的系列实践文章。
 - `.github/workflows/hugo.yaml`：GitHub Actions 自动构建与发布流水线。
