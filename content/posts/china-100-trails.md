@@ -6,7 +6,7 @@ tags: ["徒步", "户外", "路线汇总"]
 categories: ["徒步"]
 ---
 
-这里汇总国内 100 条知名徒步路线，按省份分类，每条只给最关键的四项：**路线名称、公里数、适宜季节、一句话介绍**，方便先按家乡和假期长度筛出候选，再做细攻略。
+这里汇总国内 100 条知名徒步路线，先按东北、华北、华东、华中、华南、西南、西北七大区域分组，区域内再按省份分类，每条只给最关键的四项：**路线名称、公里数、适宜季节、一句话介绍**，方便先按家乡和假期长度筛出候选，再做细攻略。
 
 > 说明：公里数为常见走法的约数，同一条线不同走法出入不小；个别线路处于生态关闭或明令禁止穿越状态，已在介绍中注明，只作收录、不可前往。出发前务必再查一次官方公告、天气和开放状态，并备好离线轨迹与下撤方案。
 
@@ -16,9 +16,11 @@ categories: ["徒步"]
 - **进阶**：有过夜经验后，再上武功山全穿、雨崩、四姑娘山长穿毕这类 3–5 天的高原线，注意海拔适应。
 - **高手 / 专家**：贡嘎大环线、乌孙古道、珠峰东坡嘎玛沟、狼塔一类长线，只跟成熟队伍、请向导，不单独行动。
 
-## 路线总表（按省份）
+## 路线总表（按大区 — 省份）
 
-## 吉林
+## 东北
+
+### 吉林
 
 ![代表路线：长白山北西坡穿越 · 长白山天池](https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Tianchi_Lake_of_Changbai_20130714.jpeg/1280px-Tianchi_Lake_of_Changbai_20130714.jpeg)
 
@@ -30,7 +32,7 @@ categories: ["徒步"]
 | 长白山北西坡穿越 | 约 35 km | 6–9月 | 天池与火山高山花园穿越 |
 | 望天鹅 | 约 12 km | 6–10月 | 长白山南麓火山峡谷徒步 |
 
-## 黑龙江
+### 黑龙江
 
 ![代表路线：五大连池 · 五大连池火山地貌](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Hornito_in_Wudalianchi_1%2C_Aug_2019.jpg/1280px-Hornito_in_Wudalianchi_1%2C_Aug_2019.jpg)
 
@@ -42,7 +44,21 @@ categories: ["徒步"]
 | 小兴安岭红松林徒步 | 约 17 km | 5–10月 | 伊春原始红松林轻徒步 |
 | 五大连池 | 约 18 km | 5–10月 | 火山熔岩台地徒步 |
 
-## 内蒙古
+### 辽宁
+
+![代表路线：千山 · 鞍山千山](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/%E4%B8%AD%E5%9B%BD%E8%BE%BD%E5%AE%81%E7%9C%81%E9%9E%8D%E5%B1%B1%E5%B8%82%E5%8D%83%E5%B1%B1%E6%AD%A3%E9%97%A8_-_panoramio.jpg/1280px-%E4%B8%AD%E5%9B%BD%E8%BE%BD%E5%AE%81%E7%9C%81%E9%9E%8D%E5%B1%B1%E5%B8%82%E5%8D%83%E5%B1%B1%E6%AD%A3%E9%97%A8_-_panoramio.jpg)
+
+*代表路线：千山 · 鞍山千山*
+
+
+| 路线名称 | 公里 | 适宜季节 | 一句话介绍 |
+| --- | ---: | --- | --- |
+| 千山 | 约 20 km | 4–10月 | 辽东千山峰林景区徒步 |
+| 丹东凤凰山 | 约 12 km | 5–10月 | 玻璃栈道与险峰出名的辽东名山 |
+
+## 华北
+
+### 内蒙古
 
 ![代表路线：呼伦贝尔草原徒步 · 呼伦贝尔草原](https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Hulunbuir_Grasslands%2C_Inner_Mongolia.jpg/1280px-Hulunbuir_Grasslands%2C_Inner_Mongolia.jpg)
 
@@ -56,19 +72,7 @@ categories: ["徒步"]
 | 乌兰布统草原徒步 | 约 25 km | 6–10月 | 草原丘陵与白桦林徒步 |
 | 巴丹吉林沙漠精选 | 约 35 km | 9–10月 | 沙山与海子相间的沙漠腹地徒步 |
 
-## 辽宁
-
-![代表路线：千山 · 鞍山千山](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/%E4%B8%AD%E5%9B%BD%E8%BE%BD%E5%AE%81%E7%9C%81%E9%9E%8D%E5%B1%B1%E5%B8%82%E5%8D%83%E5%B1%B1%E6%AD%A3%E9%97%A8_-_panoramio.jpg/1280px-%E4%B8%AD%E5%9B%BD%E8%BE%BD%E5%AE%81%E7%9C%81%E9%9E%8D%E5%B1%B1%E5%B8%82%E5%8D%83%E5%B1%B1%E6%AD%A3%E9%97%A8_-_panoramio.jpg)
-
-*代表路线：千山 · 鞍山千山*
-
-
-| 路线名称 | 公里 | 适宜季节 | 一句话介绍 |
-| --- | ---: | --- | --- |
-| 千山 | 约 20 km | 4–10月 | 辽东千山峰林景区徒步 |
-| 丹东凤凰山 | 约 12 km | 5–10月 | 玻璃栈道与险峰出名的辽东名山 |
-
-## 北京
+### 北京
 
 ![代表路线：香山—西山步道 · 北京香山公园](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Xiangshan_%28Fragrant_Hills%29_Park_%2830622034487%29.jpg/1280px-Xiangshan_%28Fragrant_Hills%29_Park_%2830622034487%29.jpg)
 
@@ -81,7 +85,7 @@ categories: ["徒步"]
 | 海坨山 | 约 18 km | 5–10月 | 北京第二高峰的高山草甸徒步 |
 | 京西古道 | 约 20 km | 春秋两季 | 门头沟千年商旅古道 |
 
-## 天津
+### 天津
 
 ![代表路线：盘山 · 蓟州盘山](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Pan_shan.jpg/1280px-Pan_shan.jpg)
 
@@ -92,7 +96,7 @@ categories: ["徒步"]
 | --- | ---: | --- | --- |
 | 盘山 | 约 12 km | 4–10月 | 京东第一山的盘山景区徒步 |
 
-## 河北
+### 河北
 
 ![代表路线：金山岭—司马台长城 · 金山岭长城](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/%E9%87%91%E5%B1%B1%E5%B2%AD%E9%95%BF%E5%9F%8E_-_Jinshanling_Great_Wall_%287837756572%29.jpg/1280px-%E9%87%91%E5%B1%B1%E5%B2%AD%E9%95%BF%E5%9F%8E_-_Jinshanling_Great_Wall_%287837756572%29.jpg)
 
@@ -106,7 +110,7 @@ categories: ["徒步"]
 | 白石山 | 约 15 km | 5–10月 | 太行之首的白石山峰林徒步 |
 | 小五台山 | 约 25 km | 6–9月 | 河北最高峰的高山穿越 |
 
-## 山西
+### 山西
 
 ![代表路线：五台山大五朝台 · 五台山](https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Mount_Wutai_%E4%BA%94%E5%8F%B0%E5%B1%B1_-_panoramio.jpg/1280px-Mount_Wutai_%E4%BA%94%E5%8F%B0%E5%B1%B1_-_panoramio.jpg)
 
@@ -119,18 +123,9 @@ categories: ["徒步"]
 | 恒山—悬空寺 | 约 15 km | 4–10月 | 北岳恒山与悬空寺人文徒步 |
 | 芦芽山 | 约 15 km | 5–10月 | 管涔山主峰与万年冰洞徒步 |
 
-## 河南
+## 华东
 
-![代表路线：南太行穿越 · 南太行（河南辉县）](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/%E5%A4%AA%E8%A1%8C%E5%B1%B1%E9%B3%A5%E7%9E%B0_%28%E6%B2%B3%E5%8D%97%E8%BC%9D%E7%B8%A3%29.jpg/1280px-%E5%A4%AA%E8%A1%8C%E5%B1%B1%E9%B3%A5%E7%9E%B0_%28%E6%B2%B3%E5%8D%97%E8%BC%9D%E7%B8%A3%29.jpg)
-
-*代表路线：南太行穿越 · 南太行（河南辉县）*
-
-
-| 路线名称 | 公里 | 适宜季节 | 一句话介绍 |
-| --- | ---: | --- | --- |
-| 南太行穿越 | 约 50 km | 4–6月、9–11月 | 郭亮王莽岭与挂壁公路嶂石岩地貌 |
-
-## 山东
+### 山东
 
 ![代表路线：泰山登山盘道 · 泰山](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/50188-Taishan-Mount_Tai.jpg/1280px-50188-Taishan-Mount_Tai.jpg)
 
@@ -142,7 +137,7 @@ categories: ["徒步"]
 | 泰山登山盘道 | 约 15 km | 春秋两季 | 五岳之首的经典石阶登山道 |
 | 崂山巨峰环线 | 约 20 km | 4–10月 | 海上名山巨峰环线徒步 |
 
-## 江苏
+### 江苏
 
 ![代表路线：南京紫金山 · 紫金山·中山陵](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/20231124_Zhongshan_Ling_%28081708%29.jpg/1280px-20231124_Zhongshan_Ling_%28081708%29.jpg)
 
@@ -153,7 +148,7 @@ categories: ["徒步"]
 | --- | ---: | --- | --- |
 | 南京紫金山 | 约 12 km | 春秋两季 | 钟山风景区城市徒步 |
 
-## 安徽
+### 安徽
 
 ![代表路线：黄山峰林穿越 · 黄山](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Mount-huangshan_53319729912.jpg/1280px-Mount-huangshan_53319729912.jpg)
 
@@ -168,7 +163,7 @@ categories: ["徒步"]
 | 天柱山 | 约 18 km | 4–10月 | 安徽三大名山之一的峰林徒步 |
 | 九华山 | 约 20 km | 春秋两季 | 佛教名山九华山景区徒步 |
 
-## 浙江
+### 浙江
 
 ![代表路线：雁荡山 · 雁荡山大龙湫](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/%E4%BB%B0%E6%9C%9B%E5%A4%A7%E9%BE%99%E6%B9%AB_-_Look_up_at_Dalongqiu_Waterfall_-_2010.04_-_panoramio.jpg/1280px-%E4%BB%B0%E6%9C%9B%E5%A4%A7%E9%BE%99%E6%B9%AB_-_Look_up_at_Dalongqiu_Waterfall_-_2010.04_-_panoramio.jpg)
 
@@ -182,7 +177,7 @@ categories: ["徒步"]
 | 雁荡山 | 约 18 km | 春秋两季 | 浙东南奇峰瀑布徒步 |
 | 千八线 | 约 55 km | 3–5月、10–11月 | 浙南十一尖连穿的华东虐线 |
 
-## 福建
+### 福建
 
 ![代表路线：武夷山国家森林步道 · 武夷山云海](https://upload.wikimedia.org/wikipedia/commons/c/cb/Wuyi_Mountains_Sea_of_clouds.jpg)
 
@@ -195,20 +190,7 @@ categories: ["徒步"]
 | 太姥山 | 约 12 km | 4–10月 | 海上仙都太姥山峰林徒步 |
 | 福州鼓山 | 约 10 km | 秋冬两季 | 鼓岭古道的城市近郊徒步 |
 
-## 湖北
-
-![代表路线：神农架老君山穿越 · 神农架](https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/%E7%A5%9E%E5%86%9C%E6%9E%B64797.jpg/1280px-%E7%A5%9E%E5%86%9C%E6%9E%B64797.jpg)
-
-*代表路线：神农架老君山穿越 · 神农架*
-
-
-| 路线名称 | 公里 | 适宜季节 | 一句话介绍 |
-| --- | ---: | --- | --- |
-| 神农架老君山穿越 | 约 40 km | 5–10月 | 湖北原始森林与金丝猴栖息地 |
-| 宜昌大老岭穿越 | 约 50 km | 5–10月 | 鄂西山地森林穿越 |
-| 武当山古神道 | 约 25 km | 春秋两季 | 道教名山古建筑群徒步 |
-
-## 江西
+### 江西
 
 ![代表路线：武功山全穿 · 武功山高山草甸](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Wugongshan_jisi_yizhi_8384.jpg/1280px-Wugongshan_jisi_yizhi_8384.jpg)
 
@@ -221,7 +203,33 @@ categories: ["徒步"]
 | 三清山 | 约 20 km | 春秋两季 | 道教名山花岗岩峰林徒步 |
 | 庐山 | 约 25 km | 夏秋两季 | 牯岭至五老峰的避暑名山徒步 |
 
-## 湖南
+## 华中
+
+### 河南
+
+![代表路线：南太行穿越 · 南太行（河南辉县）](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/%E5%A4%AA%E8%A1%8C%E5%B1%B1%E9%B3%A5%E7%9E%B0_%28%E6%B2%B3%E5%8D%97%E8%BC%9D%E7%B8%A3%29.jpg/1280px-%E5%A4%AA%E8%A1%8C%E5%B1%B1%E9%B3%A5%E7%9E%B0_%28%E6%B2%B3%E5%8D%97%E8%BC%9D%E7%B8%A3%29.jpg)
+
+*代表路线：南太行穿越 · 南太行（河南辉县）*
+
+
+| 路线名称 | 公里 | 适宜季节 | 一句话介绍 |
+| --- | ---: | --- | --- |
+| 南太行穿越 | 约 50 km | 4–6月、9–11月 | 郭亮王莽岭与挂壁公路嶂石岩地貌 |
+
+### 湖北
+
+![代表路线：神农架老君山穿越 · 神农架](https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/%E7%A5%9E%E5%86%9C%E6%9E%B64797.jpg/1280px-%E7%A5%9E%E5%86%9C%E6%9E%B64797.jpg)
+
+*代表路线：神农架老君山穿越 · 神农架*
+
+
+| 路线名称 | 公里 | 适宜季节 | 一句话介绍 |
+| --- | ---: | --- | --- |
+| 神农架老君山穿越 | 约 40 km | 5–10月 | 湖北原始森林与金丝猴栖息地 |
+| 宜昌大老岭穿越 | 约 50 km | 5–10月 | 鄂西山地森林穿越 |
+| 武当山古神道 | 约 25 km | 春秋两季 | 道教名山古建筑群徒步 |
+
+### 湖南
 
 ![代表路线：张家界峰林徒步 · 张家界峰林](https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Zhangjiajie_National_Forest_Park_%E5%BC%A0%E5%AE%B6%E7%95%8C%E5%9B%BD%E5%AE%B6%E6%A3%AE%E6%9E%97%E5%85%AC%E5%9B%AD%2C_Hunan%2C_2023_%2852669865292%29.jpg/1280px-Zhangjiajie_National_Forest_Park_%E5%BC%A0%E5%AE%B6%E7%95%8C%E5%9B%BD%E5%AE%B6%E6%A3%AE%E6%9E%97%E5%85%AC%E5%9B%AD%2C_Hunan%2C_2023_%2852669865292%29.jpg)
 
@@ -234,7 +242,9 @@ categories: ["徒步"]
 | 衡山 | 约 20 km | 春秋两季 | 南岳衡山祝融峰徒步 |
 | 莽山 | 约 15 km | 4–10月 | 南岭莽山五指峰徒步 |
 
-## 广东
+## 华南
+
+### 广东
 
 ![代表路线：丹霞山 · 丹霞山](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/%E4%B8%B9%E9%9C%9E%E5%B1%B1_01.jpg/1280px-%E4%B8%B9%E9%9C%9E%E5%B1%B1_01.jpg)
 
@@ -247,7 +257,7 @@ categories: ["徒步"]
 | 丹霞山 | 约 15 km | 春秋两季 | 丹霞地貌命名地的峰林徒步 |
 | 深圳东西冲海岸线 | 约 12 km | 秋冬两季 | 大鹏半岛经典海岸穿越 |
 
-## 广西
+### 广西
 
 ![代表路线：漓江杨堤—兴坪 · 阳朔漓江](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Yangshuo_Li_Jiang_2012.09.30_17-50-33.jpg/1280px-Yangshuo_Li_Jiang_2012.09.30_17-50-33.jpg)
 
@@ -261,7 +271,7 @@ categories: ["徒步"]
 | 猫儿山 | 约 18 km | 4–10月 | 华南最高峰与漓江源头徒步 |
 | 龙脊梯田 | 约 15 km | 4–10月（5月放水、9月金黄） | 金坑至平安寨的梯田徒步 |
 
-## 海南
+### 海南
 
 ![代表路线：五指山 · 五指山](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Wuzhi_Shan_Hainan_China.jpg/1280px-Wuzhi_Shan_Hainan_China.jpg)
 
@@ -273,7 +283,7 @@ categories: ["徒步"]
 | 五指山 | 约 15 km | 11月–次年4月 | 海南最高峰热带雨林登山 |
 | 尖峰岭 | 约 12 km | 11月–次年4月 | 海南尖峰岭雨林徒步 |
 
-## 香港
+### 香港
 
 ![代表路线：麦理浩径全程 · 麦理浩径标距柱](https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/20190604_Maclehose_trail_plate.jpg/1280px-20190604_Maclehose_trail_plate.jpg)
 
@@ -284,7 +294,9 @@ categories: ["徒步"]
 | --- | ---: | --- | --- |
 | 麦理浩径全程（香港） | 100 km | 10月–次年3月 | 十段连成的世界级海岸山径 |
 
-## 重庆
+## 西南
+
+### 重庆
 
 ![代表路线：武隆天生三桥—仙女山 · 武隆天生三桥](https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Wulongtianshengsanqiao.JPG/1280px-Wulongtianshengsanqiao.JPG)
 
@@ -296,7 +308,7 @@ categories: ["徒步"]
 | 武隆天生三桥—仙女山 | 约 15 km | 春秋两季 | 喀斯特天坑天生桥徒步 |
 | 金佛山 | 约 18 km | 四季皆宜 | 重庆金佛山方竹林海徒步 |
 
-## 贵州
+### 贵州
 
 ![代表路线：梵净山 · 梵净山](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Gorge%2C_Mount_Fanjing%2C_31_March_2020D.jpg/1280px-Gorge%2C_Mount_Fanjing%2C_31_March_2020D.jpg)
 
@@ -309,7 +321,7 @@ categories: ["徒步"]
 | 荔波茂兰 | 约 20 km | 4–10月 | 喀斯特原始森林徒步 |
 | 万峰林 | 约 12 km | 2–4月、春秋两季 | 兴义万峰林田园峰林徒步 |
 
-## 云南
+### 云南
 
 ![代表路线：虎跳峡高路 · 虎跳峡](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Yunnan_China_Tiger-Leaping-Gorge-04.jpg/1280px-Yunnan_China_Tiger-Leaping-Gorge-04.jpg)
 
@@ -325,7 +337,7 @@ categories: ["徒步"]
 | 大理苍山玉带路 | 约 18 km | 四季皆宜（春秋最佳） | 苍山半山腰的云游玉带路 |
 | 哈巴雪山 | 约 25 km | 4–6月、9–11月 | 入门级雪山攀登徒步 |
 
-## 四川
+### 四川
 
 ![代表路线：贡嘎大环线 · 贡嘎山](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Minya_Konka%2C_from_the_west..jpg/1280px-Minya_Konka%2C_from_the_west..jpg)
 
@@ -343,7 +355,7 @@ categories: ["徒步"]
 | 海螺沟 | 约 18 km | 秋冬两季 | 贡嘎东坡冰川森林徒步 |
 | 牛背山 | 约 20 km | 3–5月、10–11月 | 360度雪山观景台徒步 |
 
-## 西藏
+### 西藏
 
 ![代表路线：冈仁波齐转山 · 冈仁波齐](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Kailash_Tibet.jpg/1280px-Kailash_Tibet.jpg)
 
@@ -361,7 +373,9 @@ categories: ["徒步"]
 | 南迦巴瓦大本营 | 约 20 km | 3–4月、10–11月 | 雅鲁藏布大峡谷直面南迦巴瓦 |
 | 羊卓雍措环湖精选段 | 约 25 km | 5–10月 | 圣湖羊湖环湖徒步精选 |
 
-## 青海
+## 西北
+
+### 青海
 
 ![代表路线：青海湖环湖精选段 · 青海湖](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Lake_Qinghai_Qinghai_China_%E9%9D%92%E6%B5%B7_%E9%9D%92%E6%B5%B7%E6%B9%96_-_panoramio.jpg/1280px-Lake_Qinghai_Qinghai_China_%E9%9D%92%E6%B5%B7_%E9%9D%92%E6%B5%B7%E6%B9%96_-_panoramio.jpg)
 
@@ -374,7 +388,7 @@ categories: ["徒步"]
 | 年保玉则环线 | 约 65 km | —（关闭中） | 青海三果洛雪山湖泊环线（注：生态关闭中，仅作收录、待官方开放） |
 | 青海湖环湖精选段 | 约 40 km | 6–9月 | 高原圣湖环湖徒步精选 |
 
-## 新疆
+### 新疆
 
 ![代表路线：喀纳斯环线 · 喀纳斯湖](https://upload.wikimedia.org/wikipedia/commons/b/bc/%E5%96%80%E7%BA%B3%E6%96%AF%E6%B9%96_-_panoramio.jpg)
 
@@ -390,7 +404,7 @@ categories: ["徒步"]
 | 博格达环线 | 约 90 km | 6–9月 | 环绕天山东段神山的高海拔环线 |
 | 赛里木湖环湖精选段 | 约 30 km | 5–9月 | 高山湖泊赛里木湖环湖徒步 |
 
-## 甘肃
+### 甘肃
 
 ![代表路线：郎木镇—扎尕那甘南线 · 甘南郎木镇](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Langmusi.jpg/1280px-Langmusi.jpg)
 
@@ -403,7 +417,7 @@ categories: ["徒步"]
 | 郎木镇—扎尕那甘南线 | 约 30 km | 6–9月 | 甘南藏乡草原徒步 |
 | 崆峒山 | 约 12 km | 春秋两季 | 平凉崆峒山道教名山徒步 |
 
-## 宁夏
+### 宁夏
 
 ![代表路线：腾格里沙漠穿越 · 腾格里沙漠](https://upload.wikimedia.org/wikipedia/commons/c/c0/Tengger_Desert.JPG)
 
@@ -415,7 +429,7 @@ categories: ["徒步"]
 | 腾格里沙漠穿越 | 约 40 km | 4–6月、9–10月 | 沙漠湖泊与星空露营穿越 |
 | 贺兰山苏峪口 | 约 15 km | 4–10月 | 贺兰山岩画与苏峪口徒步 |
 
-## 陕西
+### 陕西
 
 ![代表路线：华山 · 华山下棋亭](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Chinese_Chess_Pavilion_In_Mount_Hua.jpg/1280px-Chinese_Chess_Pavilion_In_Mount_Hua.jpg)
 
