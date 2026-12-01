@@ -1,20 +1,20 @@
 [[main]]
-  name = "Posts"
+  name = "文章"
   pageRef = "posts"
   weight = 10
 
 [[main]]
-  name = "Guides"
+  name = "指南"
   pageRef = "guides"
   weight = 20
 
 [[main]]
-  name = "Links"
+  name = "链接"
   pageRef = "links"
   weight = 30
 
 [[main]]
-  name = "About"
+  name = "关于"
   pageRef = "about"
   weight = 40
 
