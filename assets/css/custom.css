@@ -76,10 +76,19 @@ article header h1 {
   font-size: 0.92rem;
 }
 
-/* Brand logo sizing in fixed-blur header */
+/* Brand logo sizing in fixed-fill-blur header */
 .logo {
-  max-height: 2rem;
-  width: auto;
+  display: inline-flex;
+  align-items: center;
+  height: 2rem;
+  width: 2rem;
+  flex-shrink: 0;
+}
+
+.logo svg {
+  width: 2rem;
+  height: 2rem;
+  display: block;
 }
 
 /* ==========================================================================
