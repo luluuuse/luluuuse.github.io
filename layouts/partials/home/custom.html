@@ -1,0 +1,287 @@
+{{ $disableImageOptimization := .Site.Params.disableImageOptimization | default false }}
+{{ $posts := where .Site.RegularPages "Type" "in" (.Site.Params.mainSections | default (slice "posts")) }}
+{{ $posts = $posts.ByDate.Reverse }}
+{{ $featuredPost := index $posts 0 }}
+{{ $morePosts := after 1 $posts }}
+{{ $maxMore := sub (.Site.Params.homepage.showRecentItems | default 6) 1 }}
+{{ $defaultFeat := "" }}
+{{ with .Site.Params.defaultFeaturedImage }}
+  {{ $defaultFeat = resources.Get . }}
+{{ end }}
+
+{{/* 1. Editorial Hero Banner */}}
+{{ $heroImg := "" }}
+{{ with .Site.Params.homepage.homepageImage }}
+  {{ $heroImg = resources.Get . }}
+{{ end }}
+{{ $authorImg := "" }}
+{{ with .Site.Params.Author.image }}
+  {{ $authorImg = resources.Get . }}
+{{ end }}
+
+<div class="ed-home">
+  <section class="ed-hero" aria-label="站点导览">
+    {{ if $heroImg }}
+      {{ $heroSrc := $heroImg.RelPermalink }}
+      {{ if and (not $disableImageOptimization) (ne $heroImg.MediaType.SubType "svg") }}
+        {{ $heroSrc = ($heroImg.Resize "1800x q85").RelPermalink }}
+      {{ end }}
+      <div class="ed-hero-media">
+        <img
+          src="{{ $heroSrc }}"
+          alt=""
+          class="nozoom ed-hero-img"
+          loading="eager"
+          fetchpriority="high"
+          role="presentation">
+        <div class="ed-hero-scrim"></div>
+      </div>
+    {{ end }}
+
+    <div class="ed-hero-inner">
+      <div class="ed-hero-eyebrow">
+        <span>FIELD NOTES</span>
+        <span class="ed-dot" aria-hidden="true">·</span>
+        <span>DIGITAL GARDEN</span>
+        <span class="ed-dot" aria-hidden="true">·</span>
+        <span>{{ now.Format "2006" }}</span>
+      </div>
+
+      <h1 class="ed-hero-title">
+        {{ .Site.Params.Author.name | default .Site.Title }}
+      </h1>
+
+      {{ with .Site.Params.Author.headline }}
+        <p class="ed-hero-lead">{{ . }}</p>
+      {{ end }}
+
+      <div class="ed-hero-actions">
+        <a href="{{ "posts/" | relLangURL }}" class="ed-btn ed-btn-primary">
+          <span>浏览全部文章</span>
+          <span class="ed-arrow" aria-hidden="true">→</span>
+        </a>
+        <a href="{{ "about/" | relLangURL }}" class="ed-btn ed-btn-ghost">
+          <span>关于我</span>
+        </a>
+        <div class="ed-hero-socials">
+          {{ with .Site.Params.Author.links }}
+            {{ range $links := . }}
+              {{ range $name, $url := $links }}
+                <a
+                  href="{{ $url | safeURL }}"
+                  class="ed-social-link"
+                  target="_blank"
+                  rel="me noopener noreferrer"
+                  aria-label="{{ $name | title }}"
+                  title="{{ $name | title }}">
+                  {{ partial "icon.html" $name }}
+                </a>
+              {{ end }}
+            {{ end }}
+          {{ end }}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  {{/* 2. Cover Story (Latest Featured Article) */}}
+  {{ with $featuredPost }}
+    {{ $coverImg := "" }}
+    {{ $images := .Resources.ByType "image" }}
+    {{ range slice "*feature*" "*cover*" "*thumbnail*" }}
+      {{ if not $coverImg }}
+        {{ $coverImg = $images.GetMatch . }}
+      {{ end }}
+    {{ end }}
+    {{ if not $coverImg }}
+      {{ $coverImg = $defaultFeat }}
+    {{ end }}
+
+    <section class="ed-section" aria-labelledby="ed-cover-heading">
+      <div class="ed-section-header">
+        <div>
+          <span class="ed-kicker">COVER STORY</span>
+          <h2 id="ed-cover-heading" class="ed-section-title">当期精选</h2>
+        </div>
+        <a href="{{ "posts/" | relLangURL }}" class="ed-section-more">
+          <span>查看归档</span>
+          <span aria-hidden="true">→</span>
+        </a>
+      </div>
+
+      <article class="ed-cover-card">
+        <a href="{{ .RelPermalink }}" class="ed-cover-link" aria-label="阅读 {{ .Title }}">
+          <div class="ed-cover-media">
+            {{ if $coverImg }}
+              {{ $imgSrc := $coverImg.RelPermalink }}
+              {{ if and (not $disableImageOptimization) (ne $coverImg.MediaType.SubType "svg") }}
+                {{ $imgSrc = ($coverImg.Fill "1200x760 Center q85").RelPermalink }}
+              {{ end }}
+              <img
+                src="{{ $imgSrc }}"
+                alt="{{ .Title }}"
+                class="nozoom ed-cover-img"
+                loading="eager">
+            {{ end }}
+          </div>
+
+          <div class="ed-cover-body">
+            <div class="ed-meta">
+              {{ with .Params.categories }}
+                <span class="ed-meta-cat">{{ index . 0 }}</span>
+                <span class="ed-meta-sep" aria-hidden="true">/</span>
+              {{ end }}
+              <time datetime="{{ .Date.Format "2006-01-02" }}">
+                {{ .Date.Format ($.Site.Language.Params.dateFormat | default "2006年1月2日") }}
+              </time>
+              <span class="ed-meta-sep" aria-hidden="true">·</span>
+              <span>{{ .WordCount }} 字</span>
+              <span class="ed-meta-sep" aria-hidden="true">·</span>
+              <span>{{ .ReadingTime }} 分钟</span>
+            </div>
+
+            <h3 class="ed-cover-title">{{ .Title }}</h3>
+
+            {{ with .Description | default .Summary }}
+              <p class="ed-cover-desc">{{ . | plainify | truncate 140 }}</p>
+            {{ end }}
+
+            <div class="ed-cover-footer">
+              {{ with .Params.tags }}
+                <div class="ed-tags">
+                  {{ range first 3 . }}
+                    <span class="ed-tag"># {{ . }}</span>
+                  {{ end }}
+                </div>
+              {{ end }}
+              <span class="ed-readmore">
+                阅读全文 <span class="ed-arrow" aria-hidden="true">→</span>
+              </span>
+            </div>
+          </div>
+        </a>
+      </article>
+    </section>
+  {{ end }}
+
+  {{/* 3. More Stories Grid (auto-scales as new posts are added) */}}
+  {{ if gt (len $morePosts) 0 }}
+    <section class="ed-section" aria-labelledby="ed-recent-heading">
+      <div class="ed-section-header">
+        <div>
+          <span class="ed-kicker">RECENT ISSUES</span>
+          <h2 id="ed-recent-heading" class="ed-section-title">更多文章</h2>
+        </div>
+        <a href="{{ "posts/" | relLangURL }}" class="ed-section-more">
+          <span>全部文章</span>
+          <span aria-hidden="true">→</span>
+        </a>
+      </div>
+
+      <div class="ed-post-grid">
+        {{ range first $maxMore $morePosts }}
+          {{ $cardImg := "" }}
+          {{ $images := .Resources.ByType "image" }}
+          {{ range slice "*feature*" "*cover*" "*thumbnail*" }}
+            {{ if not $cardImg }}
+              {{ $cardImg = $images.GetMatch . }}
+            {{ end }}
+          {{ end }}
+          {{ if not $cardImg }}
+            {{ $cardImg = $defaultFeat }}
+          {{ end }}
+
+          <article class="ed-card">
+            <a href="{{ .RelPermalink }}" class="ed-card-link">
+              <div class="ed-card-media">
+                {{ if $cardImg }}
+                  {{ $src := $cardImg.RelPermalink }}
+                  {{ if and (not $disableImageOptimization) (ne $cardImg.MediaType.SubType "svg") }}
+                    {{ $src = ($cardImg.Fill "800x500 Center q85").RelPermalink }}
+                  {{ end }}
+                  <img src="{{ $src }}" alt="{{ .Title }}" class="nozoom ed-card-img" loading="lazy">
+                {{ end }}
+              </div>
+              <div class="ed-card-body">
+                <div class="ed-meta">
+                  {{ with .Params.categories }}
+                    <span class="ed-meta-cat">{{ index . 0 }}</span>
+                    <span class="ed-meta-sep" aria-hidden="true">/</span>
+                  {{ end }}
+                  <time datetime="{{ .Date.Format "2006-01-02" }}">
+                    {{ .Date.Format ($.Site.Language.Params.dateFormat | default "2006年1月2日") }}
+                  </time>
+                </div>
+                <h3 class="ed-card-title">{{ .Title }}</h3>
+                {{ with .Description | default .Summary }}
+                  <p class="ed-card-desc">{{ . | plainify | truncate 90 }}</p>
+                {{ end }}
+              </div>
+            </a>
+          </article>
+        {{ end }}
+      </div>
+    </section>
+  {{ end }}
+
+  {{/* 4. Editorial Focus Index (Magazine 01 / 02 / 03 Index) */}}
+  <section class="ed-section" aria-labelledby="ed-index-heading">
+    <div class="ed-section-header">
+      <div>
+        <span class="ed-kicker">CURATED INDEX</span>
+        <h2 id="ed-index-heading" class="ed-section-title">专栏与探索方向</h2>
+      </div>
+    </div>
+
+    <div class="ed-pillars">
+      <a href="{{ "categories/徒步/" | relLangURL }}" class="ed-pillar">
+        <span class="ed-pillar-num">01</span>
+        <h3 class="ed-pillar-title">山野与徒步</h3>
+        <p class="ed-pillar-desc">按区域与季节梳理国内经典徒步线路、轨迹参考与户外安全手记。</p>
+        <span class="ed-pillar-cta">进入专题 <span class="ed-arrow" aria-hidden="true">→</span></span>
+      </a>
+
+      <a href="{{ "posts/" | relLangURL }}" class="ed-pillar">
+        <span class="ed-pillar-num">02</span>
+        <h3 class="ed-pillar-title">技术与工具</h3>
+        <p class="ed-pillar-desc">沉淀可复用的工程笔记、自动化工作流与日常顺手的小工具实践。</p>
+        <span class="ed-pillar-cta">查看文章 <span class="ed-arrow" aria-hidden="true">→</span></span>
+      </a>
+
+      <a href="{{ "links/" | relLangURL }}" class="ed-pillar">
+        <span class="ed-pillar-num">03</span>
+        <h3 class="ed-pillar-title">常用链接与资源</h3>
+        <p class="ed-pillar-desc">长期收藏的户外地图工具、技术参考文档与实用站点导航。</p>
+        <span class="ed-pillar-cta">浏览导航 <span class="ed-arrow" aria-hidden="true">→</span></span>
+      </a>
+    </div>
+  </section>
+
+  {{/* 5. Quiet Editorial Author Colophon */}}
+  <section class="ed-colophon" aria-label="关于作者">
+    <div class="ed-colophon-inner">
+      {{ if $authorImg }}
+        {{ $avatarSrc := $authorImg.RelPermalink }}
+        {{ if and (not $disableImageOptimization) (ne $authorImg.MediaType.SubType "svg") }}
+          {{ $avatarSrc = ($authorImg.Fill "192x192 Center q90").RelPermalink }}
+        {{ end }}
+        <img
+          src="{{ $avatarSrc }}"
+          alt="{{ .Site.Params.Author.name | default `Author` }}"
+          width="72"
+          height="72"
+          class="nozoom ed-colophon-avatar"
+          loading="lazy">
+      {{ end }}
+      <div class="ed-colophon-copy">
+        <span class="ed-kicker">ABOUT THE AUTHOR</span>
+        <h2 class="ed-colophon-name">{{ .Site.Params.Author.name | default .Site.Title }}</h2>
+        <p class="ed-colophon-bio">{{ .Site.Params.Author.bio }}</p>
+      </div>
+      <a href="{{ "about/" | relLangURL }}" class="ed-btn ed-btn-outline">
+        <span>了解更多</span>
+        <span class="ed-arrow" aria-hidden="true">→</span>
+      </a>
+    </div>
+  </section>
+</div>

@@ -1,7 +1,0 @@
-name = "CRT Terminal"
-license = "MIT"
-description = "A retro amber-phosphor CRT terminal Hugo theme with ASCII art headers, tree guides, and Vim navigation."
-min_version = "0.120.0"
-
-[author]
-  name = "luluuuse"

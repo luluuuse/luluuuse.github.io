@@ -9,13 +9,15 @@ title = "luluuuse"
   isoCode = "zh-cn"
   rtl = false
   dateFormat = "2006年1月2日"
-  description = "luluuuse 的个人博客：技术笔记、工具开发与系统折腾实践"
+  logo = "img/logo.svg"
+  description = "WTOD 的个人画报与数字花园：记录技术笔记、工具开发与户外徒步足迹。"
 
   [params.author]
     name = "WTOD"
-    headline = "记录技术笔记、工具开发与系统折腾"
-    image = "img/author.svg"
-    bio = "这里是 luluuuse 的个人站点，托管于 GitHub Pages，使用 Hugo 与 Blowfish 主题构建。"
+    headline = "在代码与山野之间，记录技术笔记、工具开发与徒步足迹。"
+    image = "img/author.jpg"
+    bio = "写代码、造工具，也喜欢背上包走进山野。这里整理长期有效的技术笔记、实用工具与徒步路线。"
     links = [
       { github = "https://github.com/luluuuse" },
+      { rss = "/index.xml" },
     ]
