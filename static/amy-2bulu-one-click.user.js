@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         amy 两步路一键下载 GPX
 // @namespace    amy-2bulu-one-click
-// @version      2.9.1
+// @version      2.9.2
 // @description  在两步路轨迹详情页右下角加一个按钮，点击直接用页面自身轨迹接口导出 GPX，不走下载按钮、不触发人机验证。只用页面自身接口，不读 cookie、不外传数据。
 // @match        https://www.2bulu.com/*
 // @updateURL    https://raw.githubusercontent.com/luluuuse/luluuuse.github.io/main/static/amy-2bulu-one-click.user.js
@@ -432,6 +432,7 @@ function buildGpx(segments, markers, name, stats) {
       '<button id="amy-b-purge" style="margin:4px 4px 0 0;padding:6px 10px;background:#8e44ad;color:#fff;border:0;border-radius:5px;cursor:pointer">清理不合格</button>' +
       '<button id="amy-b-clear" style="margin:4px 4px 0 0;padding:6px 10px;background:#eee;border:1px solid #bbb;border-radius:5px;cursor:pointer">清空队列</button>' +
       '<button id="amy-b-export" style="margin:4px 4px 0 0;padding:6px 10px;background:#2980b9;color:#fff;border:0;border-radius:5px;cursor:pointer">导出队列清单</button>' +
+      '<input id="amy-b-delinput" placeholder="删除编号,如16,22,24" style="margin:4px 4px 0 0;padding:5px;width:150px;border:1px solid #bbb;border-radius:5px">' +
       '<button id="amy-b-delnums" style="margin:4px 0 0;padding:6px 10px;background:#7f8c8d;color:#fff;border:0;border-radius:5px;cursor:pointer">按编号删除</button>' +
       '<div id="amy-b-list" style="margin-top:6px;max-height:180px;overflow:auto;font-size:12px;border-top:1px solid #eee;padding-top:4px">' +
       (q ? q.items.map(function (i, n) { return (n + 1) + '. [' + (i.status === 'done' ? '已下' : '待下') + '] ' + i.title; }).join('<br>') : '') + '</div>';
@@ -477,7 +478,7 @@ function buildGpx(segments, markers, name, stats) {
       downloadBlob('amy-queue.txt', txt, 'text/plain');
     };
     document.getElementById('amy-b-delnums').onclick = function () {
-      var input = prompt('输入要删除的清单编号，逗号分隔（如 16,22,24）');
+      var input = (document.getElementById('amy-b-delinput') || {}).value || '';
       if (!input) return;
       var nums = input.split(/[,，\s]+/).map(Number).filter(Boolean);
       var q2 = bqLoad(); if (!q2) return;
