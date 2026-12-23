@@ -493,7 +493,7 @@ function buildGpx(segments, markers, name, stats) {
       bqSave(q2); location.reload();
     };
     document.getElementById('amy-b-clear').onclick = function () {
-      if (confirm('清空批量队列？已下载记录保留。')) { localStorage.removeItem(BQ); location.reload(); }
+      localStorage.removeItem(BQ); location.reload();
     };
     // 收集续跑：从列表页逐页收集
     if (q && q.phase === 'collect') collectStep();
@@ -599,5 +599,3 @@ function buildGpx(segments, markers, name, stats) {
   }, 3000);
 
 })();
-
-// pc-push-test 2026-12-23
