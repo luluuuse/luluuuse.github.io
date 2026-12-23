@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         amy 两步路一键下载 GPX
 // @namespace    amy-2bulu-one-click
-// @version      2.9.2
+// @version      2.9.3
 // @description  在两步路轨迹详情页右下角加一个按钮，点击直接用页面自身轨迹接口导出 GPX，不走下载按钮、不触发人机验证。只用页面自身接口，不读 cookie、不外传数据。
 // @match        https://www.2bulu.com/*
 // @updateURL    https://raw.githubusercontent.com/luluuuse/luluuuse.github.io/main/static/amy-2bulu-one-click.user.js
@@ -434,6 +434,7 @@ function buildGpx(segments, markers, name, stats) {
       '<button id="amy-b-export" style="margin:4px 4px 0 0;padding:6px 10px;background:#2980b9;color:#fff;border:0;border-radius:5px;cursor:pointer">导出队列清单</button>' +
       '<input id="amy-b-delinput" placeholder="删除编号,如16,22,24" style="margin:4px 4px 0 0;padding:5px;width:150px;border:1px solid #bbb;border-radius:5px">' +
       '<button id="amy-b-delnums" style="margin:4px 0 0;padding:6px 10px;background:#7f8c8d;color:#fff;border:0;border-radius:5px;cursor:pointer">按编号删除</button>' +
+      '<button id="amy-b-auditdel" style="margin:4px 0 0;padding:6px 10px;background:#16a085;color:#fff;border:0;border-radius:5px;cursor:pointer">执行amy审核删除</button>' +
       '<div id="amy-b-list" style="margin-top:6px;max-height:180px;overflow:auto;font-size:12px;border-top:1px solid #eee;padding-top:4px">' +
       (q ? q.items.map(function (i, n) { return (n + 1) + '. [' + (i.status === 'done' ? '已下' : '待下') + '] ' + i.title; }).join('<br>') : '') + '</div>';
     document.body.appendChild(panel);
@@ -481,6 +482,12 @@ function buildGpx(segments, markers, name, stats) {
       var input = (document.getElementById('amy-b-delinput') || {}).value || '';
       if (!input) return;
       var nums = input.split(/[,，\s]+/).map(Number).filter(Boolean);
+      var q2 = bqLoad(); if (!q2) return;
+      q2.items = q2.items.filter(function (i, n) { return nums.indexOf(n + 1) < 0; });
+      bqSave(q2); location.reload();
+    };
+    document.getElementById('amy-b-auditdel').onclick = function () {
+      var nums = [16,22,23,24,25,27,28,29,32,34,35,36,37,40,41,42];
       var q2 = bqLoad(); if (!q2) return;
       q2.items = q2.items.filter(function (i, n) { return nums.indexOf(n + 1) < 0; });
       bqSave(q2); location.reload();
