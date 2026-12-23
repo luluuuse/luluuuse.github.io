@@ -423,7 +423,7 @@ function buildGpx(segments, markers, name, stats) {
     var doneN = q ? q.items.filter(function (i) { return i.status === 'done'; }).length : 0;
     var phaseTxt = !q ? '空闲' : q.phase === 'collect' ? ('收集中，还剩 ' + (q.pagesLeft || 0) + ' 页') :
       q.phase === 'download' ? '批量下载中' : '空闲';
-    panel.innerHTML = '<div style="font-weight:bold;color:#c0392b">amy 批量下载</div>' +
+    panel.innerHTML = '<div style="font-weight:bold;color:#c0392b">amy 批量下载 <span style="font-weight:normal;color:#888">核心2026-12-23-HN1025</span></div>' +
       '<div id="amy-b-status">状态：' + phaseTxt + '</div>' +
       '<div>队列:' + (q ? q.items.length : 0) + ' 待下:' + pend + ' 已下:' + doneN + '</div>' +
       '<button id="amy-b-collect" style="margin:4px 4px 0 0;padding:6px 10px;background:#c0392b;color:#fff;border:0;border-radius:5px;cursor:pointer">收集本列表10页</button>' +
