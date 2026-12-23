@@ -487,7 +487,7 @@ function buildGpx(segments, markers, name, stats) {
       bqSave(q2); location.reload();
     };
     document.getElementById('amy-b-auditdel').onclick = function () {
-      var nums = [16,22,23,24,25,27,28,29,32,34,35,36,37,40,41,42];
+      var nums = [1,6,8,9,11,13,14,15,16,17,19,24,25,28,29,30,33,34,35,36];
       var q2 = bqLoad(); if (!q2) return;
       q2.items = q2.items.filter(function (i, n) { return nums.indexOf(n + 1) < 0; });
       bqSave(q2); location.reload();
