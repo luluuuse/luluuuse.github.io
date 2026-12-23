@@ -1,9 +1,11 @@
 // ==UserScript==
 // @name         amy 两步路一键下载 GPX
 // @namespace    amy-2bulu-one-click
-// @version      2.9.0
+// @version      2.9.1
 // @description  在两步路轨迹详情页右下角加一个按钮，点击直接用页面自身轨迹接口导出 GPX，不走下载按钮、不触发人机验证。只用页面自身接口，不读 cookie、不外传数据。
 // @match        https://www.2bulu.com/*
+// @updateURL    https://raw.githubusercontent.com/luluuuse/luluuuse.github.io/main/static/amy-2bulu-one-click.user.js
+// @downloadURL  https://raw.githubusercontent.com/luluuuse/luluuuse.github.io/main/static/amy-2bulu-one-click.user.js
 // @grant        none
 // @run-at       document-idle
 // ==/UserScript==
